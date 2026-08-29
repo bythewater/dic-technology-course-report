@@ -1,1 +1,17 @@
 .claude/
+.agents/
+
+# 依赖与构建产物（不应进库）
+node_modules/
+output/
+
+# 本机 Codex 会话 / 迁移包（对话历史与本机绑定，不入库）
+Q355B钢拉伸试验_Codex迁移包.zip
+q355b_codex_transfer/
+
+# 技能源目录中的嵌套 git 仓库（单独管理；技能副本另行分发到 codex-skills/）
+.agents/skills/research-writing-assistant/.git/
+
+# Python 缓存
+__pycache__/
+*.pyc

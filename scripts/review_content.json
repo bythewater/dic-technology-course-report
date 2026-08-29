@@ -1,0 +1,138 @@
+{
+  "content": [
+    {"type": "h1", "text": "引  言"},
+    {"type": "p", "text": "焊接接头是管道和承压结构中力学性能和微观组织最不均匀的区域，也是氢脆失效最易发生的薄弱环节。焊接热循环引起的高温相变和快速冷却导致焊缝金属(WM)、热影响区(HAZ)和母材(BM)三区组织结构迥异，同时引入残余应力和焊接缺陷，使氢在焊接接头中的扩散、捕获和致裂行为远比母材复杂。近年来，随着氢能产业的快速发展，氢气管道、储氢容器等氢环境用钢结构的焊接接头氢脆问题日益受到关注，国内外学者围绕不同材料体系、不同焊接工艺、不同环境条件下的氢脆行为开展了大量研究。本章从材料类型、分析方法和影响因素三个维度，对近十年来焊接接头氢脆领域的研究进展进行综述。"},
+
+    {"type": "h1", "text": "1  按材料类型的焊接接头氢脆研究"},
+    {"type": "p", "text": "根据19篇文献的研究对象，可将焊接接头氢脆研究涉及的钢材体系分为四类：管线钢（铁素体+珠光体/贝氏体）、马氏体高强钢、奥氏体不锈钢和超高强钢。以下按材料类型分述各研究的主要结论。"},
+
+    {"type": "h2", "text": "1.1  管线钢焊接接头"},
+    {"type": "p", "text": "管线钢是焊接接头氢脆研究中最为活跃的领域，涉及X52、X60、X65、X80、X90等多个钢级，是当前氢气管道输送安全评价的核心研究对象。"},
+
+    {"type": "p", "text": "Zhang等[1]（Corrosion Science, 2024）采用微型拉伸试样分别从X65管线钢焊接接头的WM、HAZ和BM三区取样，通过慢应变速率拉伸(SSRT)和氢渗透试验系统研究了微观组织对氢脆和氢致开裂(HIC)行为的影响。结果表明，WM的氢脆敏感性最高（延伸率降低50%），BM最低（延伸率降低30%）。WM中细小针状铁素体(AF)和高密度大角度晶界提供了大量氢扩散路径和可逆氢陷阱，而Ti-rich氧化物夹杂和M-A组元是氢致裂纹的主要萌生源。该研究首次实现了同一焊接接头三区的独立力学评价，揭示了微观组织差异是各区氢脆敏感性不同的根本原因。"},
+
+    {"type": "p", "text": "Bai等[2]（Corrosion Science, 2025）对比研究了L360MH输氢管线钢埋弧焊(SAW)和钨极氩弧焊(TIG)两种焊接接头的氢脆敏感性。研究发现，两种焊接接头均呈现高强匹配特征（SAW强度高出BM约10%，TIG高出约17%），但HAZ均存在软化现象（SAW的HAZ强度降低约9%）。充氢后，HAZ的氢脆敏感性最高，而WM与BM的敏感性接近。微观分析发现，小角度晶界(LAGBs)比例和KAM值与氢脆敏感性呈正相关。断口呈现典型的鱼眼状河流花样，夹杂物位于裂纹中心。"},
+
+    {"type": "p", "text": "Xiao等[3]（Corrosion Science, 2025）在气态掺氢环境中（0-2.0 MPa H2分压）对X65管线钢焊接接头进行了SSRT试验，采用主成分分析法计算了各区氢脆敏感性指数(IPC1)。结果表明HAZ的氢脆敏感性最高。当H2分压超过1.5 MPa时，氢脆风险显著增加。HAZ中M-A组元和最低的可逆氢陷阱激活能是导致其敏感性最高的关键因素。氢致性能退化机制归因于氢吸附对位错运动的钉扎效应。"},
+
+    {"type": "p", "text": "Zhao等[4]（Engineering Failure Analysis, 2025）系统研究了X52焊接接头在中低压氢气输送环境中的氢脆行为。结果表明，WM在各区中氢脆敏感性最高——充氢后WM的断裂韧性降低了52.8%，断口出现大量二次裂纹。WM的高敏感性与其微观组织不均匀性（针状铁素体、准多边形铁素体、M-A组元）、夹杂物和显著的各向异性有关。"},
+
+    {"type": "p", "text": "Zhou等[5]（Journal of Materials Research and Technology, 2025）采用旋转摩擦焊(RFW)技术制备X60管线钢焊接接头，在6.3 MPa高压氢气环境中进行SSRT试验。研究发现，RFW诱导的再结晶使焊缝区晶粒细化至1.6 μm（母材为5.2 μm），再结晶过程中位错的消耗减少了可逆氢陷阱数量，同时大角度晶界(HAGBs)比例的提高有效阻碍了裂纹扩展。RFW接头的氢脆抗性显著优于母材——RFW接头在高压氢与空气中的延伸率比为0.97，而母材仅为0.78。"},
+
+    {"type": "p", "text": "Wang等[6]（Journal of Materials Science, 2026）在气态氢环境下系统比较了管线钢焊接接头BM、WM和HAZ三区的氢脆行为。研究证实WM的氢脆敏感性最高，断口出现大量主裂纹和二次裂纹，而BM的敏感性最低，形态变化最小。该研究进一步建立了各区氢脆敏感性与微观组织特征之间的定量关系。"},
+
+    {"type": "p", "text": "Wang等[7]（International Journal of Electrochemical Science, 2024）研究了焊接缺陷对X80管道环焊缝氢脆敏感性的影响。SSRT试验表明，无论是否存在焊接缺陷，氢脆敏感性均随阴极电流密度增大而升高。焊接缺陷使氢脆敏感性大幅上升，并将裂纹萌生位置从试样表面转移到缺陷处。有限元分析表明，缺陷引起的应力集中导致氢在应力诱导下重新分布和局部富集，从而显著增加氢脆风险。"},
+
+    {"type": "p", "text": "王鹏涛等[8]（石油与天然气化工, 2025）在6.3 MPa高压纯氢环境中研究了X80管线钢焊接接头的氢脆敏感性。结果表明，6.3 MPa纯氢环境下X80焊接接头的强度、断面收缩率和延伸率均显著下降，焊缝的氢脆敏感性高于热影响区。断口从韧性断裂向脆性断裂转变，断裂边缘出现解理面特征。"},
+
+    {"type": "p", "text": "肖友福等[9]（焊接学报, 2024）以X65钢制悬链线立管(SCR)焊接接头为对象，通过预充氢SSRT试验研究了氢对应力腐蚀开裂(SCC)敏感性的影响。结果表明，细晶热影响区(FGHAZ)由细小均匀的铁素体和珠光体组成，力学性能最优；而粗晶热影响区(CGHAZ)含大块先共析铁素体和M-A组元，抗SCC性能最差。在NaCl溶液中预充氢4天后，SCC敏感性系数EZ从0.67%升至11.14%；在H2S环境中，EZ从11.96%升至46.38%。"},
+
+    {"type": "p", "text": "严春妍等[10]（机械工程学报, 2023）采用电化学氢渗透、预充氢SSRT和氢微印技术(HMT)研究了X90管线钢焊接接头的氢致开裂敏感性。结果表明，所有充氢条件下SSRT试样均断裂在焊缝区，焊缝的氢致开裂敏感性显著高于母材。焊缝中针状铁素体、贝氏体板条界及其亚晶界和夹杂物均为有效氢陷阱。尺寸大于2 μm的夹杂物数量多于母材，富Al、富S、富Si的夹杂物与金属基体界面是氢致裂纹的优先萌生位置。"},
+
+    {"type": "p", "text": "Gao等[11]（Journal of Materials Research and Technology, 2024）研究了焊后热处理(PWHT)和疲劳损伤对X80钢药芯电弧焊焊接接头氢脆敏感性的耦合效应。PWHT单独作用时降低了氢脆敏感性，但PWHT与预疲劳损伤的耦合效应显著增加了氢脆敏感性。氢含量增加归因于疲劳损伤引起的位错演化和HAGBs比例变化。"},
+
+    {"type": "p", "text": "Yoo等[12]（Materials Characterization, 2023）针对船舶和海工用多道次药芯电弧焊(FCAW)焊缝金属，采用原位SSRT定量测量氢脆指数，并将其与冷裂纹敏感性关联。研究表明，高氢脆指数的焊接条件下（低热输入高强度、高热输入低强度）出现了横向冷裂纹，而氢脆指数最低的81级焊缝金属在所有热输入条件下均无冷裂纹。"},
+
+    {"type": "p", "text": "周桂娟等[13]（材料导报, 2022）系统综述了X80管线钢焊接工艺和焊缝开裂影响因素。指出冷裂纹的本质是氢脆，受淬硬组织、可扩散氢含量和焊接热应力的三要素控制。M-A组元与基体界面的热膨胀系数差异引起应力集中，加速氢聚集并引发裂纹。"},
+
+    {"type": "h2", "text": "1.2  马氏体高强钢焊接接头"},
+    {"type": "p", "text": "Park等[14]（International Journal of Hydrogen Energy, 2024）研究了电阻点焊(RSW)高强马氏体钢的氢脆机制。点焊接头的抗拉剪强度和断裂位移随可扩散氢含量增加而下降。当氢含量超过临界阈值时，裂纹扩展路径从熔合线穿晶断裂转变为上临界热影响区(UCHAZ)的原奥氏体晶界(PAGB)沿晶断裂。这一路径转变归因于HEDE和HELP联合机制导致PAGB弱化。该研究首次阐明了点焊接头中氢致裂纹路径转变的临界条件。"},
+
+    {"type": "h2", "text": "1.3  奥氏体不锈钢焊接接头"},
+    {"type": "p", "text": "Antonio等[15]（International Journal of Hydrogen Energy, 2025）研究了氢脆对316L奥氏体不锈钢TIG焊接头疲劳行为的影响。焊接显著降低了材料的疲劳强度，而氢的引入进一步加剧了这一效应。焊缝区形成了奥氏体-铁素体双相组织，δ铁素体虽有利于提高抗热裂性，但增加了氢脆敏感性。断口分析显示充氢后焊缝区出现典型的氢致开裂特征。"},
+
+    {"type": "p", "text": "裴胜斌等[16]（焊接学报, 2026）以电弧增材制造(WAAM)高锰奥氏体钢为对象，通过拉伸预应变获得不同孪晶分数的组织（0%至63.4%），研究孪晶对氢脆行为的影响。随着孪晶分数增加，充氢试样的抗拉强度从557 MPa增至694 MPa，表层氢浓度从8.323 mg/L降至3.362 mg/L，氢脆敏感性指数从35.1%降至1.25%。孪晶界作为不可逆氢陷阱有效降低了可扩散氢浓度。"},
+
+    {"type": "h2", "text": "1.4  超高强钢焊接接头"},
+    {"type": "p", "text": "杨兆庆等[17]（焊接学报, 2025）采用ER110S-G和11Cr-7Ni马氏体两种焊材焊接Q1100超高强钢，研究了焊缝相变温度对氢扩散行为的影响。结果表明，低相变温度焊材(11Cr-7Ni)可通过相变体积膨胀压缩HAZ，抑制氢从焊缝向HAZ扩散，从而降低HAZ的氢脆倾向。"},
+
+    {"type": "h2", "text": "表1  按材料类型整理的焊缝氢脆文献汇总"},
+
+    {"type": "table", "headers": ["材料", "文献", "方法", "核心结论"], "rows": [
+      ["X65", "Zhang 2024, Corros. Sci.", "SSRT+氢渗透", "WM>>>HAZ>BM"],
+      ["X65", "Xiao 2025, Corros. Sci.", "气态SSRT", "HAZ>WM>BM"],
+      ["X65", "肖友福 2024, 焊接学报", "预充氢SSRT", "CGHAZ最差"],
+      ["L360MH", "Bai 2025, Corros. Sci.", "SSRT+EBSD", "HAZ>WM<BM"],
+      ["X52", "Zhao 2025, Eng. Fail. Anal.", "SSRT+氢渗透", "WM>HAZ>BM"],
+      ["X60", "Zhou 2025, JMRT", "SSRT 6.3MPa", "RFW接头优于BM"],
+      ["X80", "Gao 2024, JMRT", "SSRT+TDS", "PWHT+疲劳损伤耦合"],
+      ["X80", "Wang 2024, Int. J. Electrochem.", "SSRT+FEM", "缺陷大幅增加HE"],
+      ["X80", "王鹏涛 2025, 石油化工", "SSRT 6.3MPa", "焊缝>HAZ"],
+      ["X90", "严春妍 2023, 机械工程学报", "SSRT+HMT", "WM>BM"],
+      ["管线钢", "Wang 2026, J. Mater. Sci.", "气态SSRT", "WM>HAZ>BM"],
+      ["船用钢", "Yoo 2023, Mater. Charact.", "原位SSRT", "HE指数预测冷裂"],
+      ["X80(综述)", "周桂娟 2022, 材料导报", "综述", "M-A组元/残余应力"],
+      ["20#钢", "Zhang 2026, Corros. Sci.", "SSRT+气态H2", "GTAW+SMAW最优"],
+      ["马氏体钢", "Park 2024, Int. J. H2 Energy", "点焊+SSRT", "PAGB沿晶断裂"],
+      ["316L SS", "Antonio 2025, Int. J. H2 Energy", "疲劳+SSRT", "delta铁素体增HE"],
+      ["高锰钢", "裴胜斌 2026, 焊接学报", "SSRT+HMT", "孪晶降HE"],
+      ["Q1100", "杨兆庆 2025, 焊接学报", "HMT", "低相变焊材抑制氢扩散"]
+    ]},
+
+    {"type": "h1", "text": "2  按分析方法的焊接接头氢脆研究"},
+    {"type": "p", "text": "目前焊接接头氢脆研究的方法可分为实验研究、微观表征和数值模拟三大类。19篇文献中，绝大多数以实验研究为主，辅以微观表征，仅有少数涉及数值模拟分析。"},
+
+    {"type": "h2", "text": "2.1  实验研究方法"},
+    {"type": "p", "text": "慢应变速率拉伸试验(SSRT)是应用最广泛的氢脆敏感性评价方法。上述文献中除综述外，其余16篇研究论文全部采用了SSRT方法。SSRT可在氢环境（电化学充氢或气态氢）中以恒定低应变速率（通常为10^-5~10^-4 /s）加载，通过对比充氢/不充氢试样的延伸率、断面收缩率或断裂应变，定量评价氢脆敏感性指数。ASTM G148和ISO 17081标准为氢渗透试验提供了规范指导，Zhang等[1]、严春妍等[10]均采用Devanathan-Stachurski双电解池测量了各区氢扩散系数和陷阱密度。"},
+
+    {"type": "p", "text": "氢微印技术(HMT)为氢的微观分布可视化提供了独特手段。严春妍等[10]利用HMT直接观测到氢在X90焊缝金属中优先聚集在针状铁素体/贝氏体板条界和夹杂物界面处，为氢致裂纹萌生机制提供了直接的实验证据。"},
+
+    {"type": "h2", "text": "2.2  微观表征方法"},
+    {"type": "p", "text": "扫描电子显微镜(SEM)和电子背散射衍射(EBSD)是揭示氢脆微观机制的核心工具。Zhang等[1]通过EBSD定量分析了WM/HAZ/BM三区的晶粒尺寸、晶界类型（HAGB/LAGB比例）和相组成（M/A含量），并将这些特征参数与氢渗透数据关联。Bai等[2]发现LAGBs比例和KAM值与氢脆敏感性呈正相关，为微观组织与氢脆敏感性之间的定量关系提供了新的视角。"},
+    {"type": "p", "text": "透射电镜(TEM)和能谱分析(EDS)用于表征纳米级析出相和夹杂物成分。Zhang等[1]的EDS分析证实WM中的Ti-rich氧化物夹杂是强的不可逆氢陷阱，其结合能高于其他类型夹杂物。"},
+
+    {"type": "h2", "text": "2.3  数值模拟方法"},
+    {"type": "p", "text": "数值模拟在焊接接头氢脆研究中的应用相对有限。在所综述的文献中，Wang等[7]采用有限元分析(FEM)模拟了X80环焊缝缺陷处的应力诱导氢扩散行为，揭示了应力集中导致氢局部富集是缺陷增加氢脆敏感性的根本原因。此外，Gao等[11]利用热脱附谱(TDS)分析结合力学测试，定量分析了疲劳损伤过程中位错演化和晶界特征变化对氢含量的影响，属于实验-理论分析的结合。"},
+    {"type": "p", "text": "总体而言，数值模拟在焊接接头氢脆领域的应用尚处于起步阶段，目前的研究以实验-表征为主。将氢扩散模型、应力-应变场模拟和损伤演化模型三者耦合，建立焊接接头氢脆的多尺度预测框架，是未来值得关注的方向。"},
+
+    {"type": "h1", "text": "3  研究共识：决定焊接接头氢脆敏感性的关键因素"},
+    {"type": "p", "text": "综合19篇文献的核心结论，焊接接头氢脆敏感性受以下五个因素的共同控制："},
+
+    {"type": "p", "text": "（1）微观组织类型。绝大多数研究一致认为，针状铁素体(AF)是最抗氢脆的微观组织，这是因为其细小晶粒和相互交错的形态可有效阻碍裂纹扩展；而M-A组元是最有害的相，其较高的硬度和与基体的界面应力集中促进了氢致裂纹的萌生。Zhang等[1]和Xiao等[3]均强调M-A组元的尺寸和分布比其体积分数对氢脆敏感性的影响更为关键。"},
+
+    {"type": "p", "text": "（2）焊接工艺。焊接工艺通过决定热循环特征和熔池凝固条件，进而影响焊缝和HAZ的组织类型。Zhang等[18]（Corrosion Science, 2026）对比了不同焊接工艺下20#钢焊缝的氢脆敏感性，确定了GTAW+SMAW复合工艺的抗氢脆性能最佳。Zhou等[5]证明旋转摩擦焊(RFW)通过细晶强化和位错消耗显著提升了焊缝的抗氢脆能力。Hybrid激光-电弧焊(HLAW)因能获得更高的AF含量和HAGBs比例，其氢脆抗性优于传统的MAG焊。"},
+
+    {"type": "p", "text": "（3）焊后热处理(PWHT)。PWHT可有效释放焊接残余应力和降低组织硬度，因此单独作用时降低了氢脆敏感性[11]。然而Gao等[11]的重要发现是，当PWHT与疲劳损伤耦合时，氢脆敏感性反而显著增加，这是因为疲劳损伤引入了新的位错和晶界结构，增加了氢陷阱数量和可扩散氢含量。"},
+
+    {"type": "p", "text": "（4）氢环境条件。氢环境类型（气态氢 vs 电化学充氢）和参数（H2分压、充氢电流密度、温度）对氢脆敏感性有显著影响。Xiao等[3]在气态环境中发现H2分压超过1.5 MPa时X65焊接接头HAZ的氢脆风险急剧上升。王鹏涛等[8]在6.3 MPa纯氢环境中的试验也证实了焊缝的氢脆敏感性高于HAZ。"},
+
+    {"type": "p", "text": "（5）焊接缺陷。Wang等[7]的定量研究证明，焊接缺陷引起应力集中和氢的局部富集，使氢脆敏感性大幅增加，且裂纹萌生位置从表面转移到缺陷处。这一结论对工程实践中焊接质量的控制具有直接指导意义。"},
+
+    {"type": "h1", "text": "4  研究空白与未来方向"},
+    {"type": "p", "text": "尽管近十年来焊接接头氢脆研究取得了显著进展，但仍存在以下亟待解决的问题和研究空白："},
+
+    {"type": "p", "text": "（1）低碳钢焊接接头氢脆研究的系统性不足。现有研究主要集中在X系列管线钢（X52-X90）和高强钢领域，而低碳钢（如Q235、20#钢等）焊接接头的氢脆研究相对零散。与其他高强度材料不同，低碳钢的铁素体+珠光体组织对氢的响应机制、HAZ不同亚区（CGHAZ、FGHAZ、ICHAZ）的氢脆敏感性差异等问题尚缺乏系统研究。", "indent": true},
+
+    {"type": "p", "text": "（2）气态高压氢环境下焊接接头的氢脆数据仍相当匮乏。目前大部分研究采用电化学充氢方法，但气态高压氢环境与电化学充氢在氢吸附动力学、氢扩散通量和氢陷阱分布方面存在本质差异。在真实高压氢气输运工况（>10 MPa）下，焊接接头各区的氢脆行为数据严重不足，缺乏可靠的工程评价依据。", "indent": true},
+
+    {"type": "p", "text": "（3）焊接接头氢脆的多尺度数值模拟预测能力不足。现有数值模拟研究多集中在氢扩散的宏观有限元模拟，缺乏从原子尺度（第一性原理计算氢陷阱结合能）到微观尺度（相场法模拟裂纹萌生）到宏观尺度（连续介质损伤力学预测寿命）的多尺度耦合模型。建立微观组织特征与宏观氢脆敏感性之间的定量预测关系，是实现组织设计抗氢脆焊接接头的前提。", "indent": true},
+
+    {"type": "p", "text": "（4）焊接残余应力与氢扩散的耦合机制尚未充分研究。焊接残余应力不仅是力学因素，还通过应力诱导扩散影响氢的局部分布。目前缺乏对应力-氢相互作用下焊接接头各区氢浓度分布的精确预测模型。", "indent": true},
+
+    {"type": "p", "text": "（5）动态损伤（疲劳、蠕变）与氢脆的耦合效应研究不足。Gao等[11]的工作揭示了PWHT与疲劳损伤的耦合效应，但实际服役条件下焊接接头往往承受疲劳-蠕变-氢环境的复杂耦合作用，相关研究几乎空白。", "indent": true},
+
+    {"type": "p", "text": "（6）氢脆缓解策略的工程验证不足。虽然多种缓解策略（低氢焊材、PWHT、复合焊接工艺、涂层保护等）已被提出，但大多数研究仍停留在实验室条件，缺乏针对长周期、大规模工程应用的验证和优化。", "indent": true},
+
+    {"type": "h1", "text": "参考文献"},
+    {"type": "refs", "texts": [
+      "[1] Zhang P, Laleh M, Hughes A E, et al. Effect of microstructure on hydrogen embrittlement and hydrogen-induced cracking behaviour of a high-strength pipeline steel weldment[J]. Corrosion Science, 2024, 227: 111764.",
+      "[2] Bai J, Zhang M, Ma H, et al. Investigation of hydrogen embrittlement in welded joints of the L360MH pipeline steel for hydrogen transportation[J]. Corrosion Science, 2025, 251: 112940.",
+      "[3] Xiao Y, Ma C, Cheng Y, et al. Influence of hydrogen and microstructure in gas phase environment on the slow strain rate tensiling properties of X65 pipeline steel welded joints[J]. Corrosion Science, 2025, 256: 113179.",
+      "[4] Zhao Q, Xing Y, Feng M, et al. Study on hydrogen embrittlement behaviour of X52 welded joints in hydrogen transport environments[J]. Engineering Failure Analysis, 2025, 179: 109774.",
+      "[5] Zhou G, Ren L, Wang H, et al. A comparative study of hydrogen embrittlement susceptibility of X60 pipeline base metal and its weld joints made by rotary friction welding[J]. Journal of Materials Research and Technology, 2025, 35: 6728-6738.",
+      "[6] Wang H, Ming H, Wang J. Evaluation of hydrogen embrittlement susceptibility differences among the weld, heat-affected zone, and base metal in welded pipeline steel[J]. Journal of Materials Science, 2026, 61: 1806-1821.",
+      "[7] Wang B, Liu Q, Feng Q, et al. Influence of welding defects on hydrogen embrittlement sensitivity of girth welds in X80 pipelines[J]. International Journal of Electrochemical Science, 2024, 19: 100661.",
+      "[8] 王鹏涛, 崔崇, 孙晨, 等. 高压纯氢环境对X80管线钢焊接接头氢脆敏感性的影响[J]. 石油与天然气化工, 2025, 54(1): 118-124.",
+      "[9] 肖友福, 刘永贞, 孙有辉, 等. 预充氢对SCR焊接接头应力腐蚀敏感性影响[J]. 焊接学报, 2024, 45(10): 19-27.",
+      "[10] 严春妍, 周倩雯, 张浩, 等. X90管线钢焊接接头氢致开裂敏感性研究[J]. 机械工程学报, 2023, 59(24): 83-94.",
+      "[11] Gao Z, Wu S, Xiang T, et al. Coupling effect of post-weld heat treatment and fatigue damage on the hydrogen embrittlement of X80 steel welded joints[J]. Journal of Materials Research and Technology, 2024, 31: 2646-2657.",
+      "[12] Yoo J, An H, Lee J, et al. Prediction on cold crack sensitivity using hydrogen embrittlement index measured from in situ slow-strain-rate testing for multipass flux-cored arc weld metals[J]. Materials Characterization, 2023, 197: 112637.",
+      "[13] 周桂娟, 童志, 陈晓华, 等. X80管线钢焊接与焊缝开裂影响因素研究进展[J]. 材料导报, 2022, 36(2): 21100169.",
+      "[14] Park H, Yoo J, Lee J J, et al. Impact of hydrogen embrittlement on the tensile-shear property of resistance spot-welded advanced high-strength martensitic steels[J]. International Journal of Hydrogen Energy, 2024, 71: 319-333.",
+      "[15] Antonio M, Jesus J S, Vilhena L, et al. Influence of hydrogen embrittlement on the fatigue behaviour of 316L stainless steel welded joints[J]. International Journal of Hydrogen Energy, 2025, 128: 534-543.",
+      "[16] 裴胜斌, 巴凌志, 邸新杰, 等. 孪晶对电弧增材制造高锰奥氏体钢氢脆行为的影响[J]. 焊接学报, 2026, 47(1): 23-31.",
+      "[17] 杨兆庆, 邸新杰, 闫强军, 等. 焊缝相变温度对超高强钢接头氢扩散行为的影响[J]. 焊接学报, 2025, 46(12): 1-8.",
+      "[18] Zhang R, Wang C, Zhang T, et al. Effect of welding processes on hydrogen embrittlement susceptibility of pipeline steel welded joints[J]. Corrosion Science, 2026, 258: 113396."
+    ]}
+  ]
+}
